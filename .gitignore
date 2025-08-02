@@ -1,0 +1,36 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment and system files
+.env
+*.log
+.DS_Store
+
+# Data files
+data/raw/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.json
+*.zip
+*.gz
+
+# VS Code or IDE config (optional, based on your setup)
+.vscode/
+.idea/
+
+# OS-generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Mac system files
+.Spotlight-V100
+.Trashes
+
